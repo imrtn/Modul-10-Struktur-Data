@@ -733,7 +733,7 @@ Kode ini digunakan untuk menguji implementasi ADT pada bstree.cpp. Program menyi
 
 ##### Output 1
 
-![Screenshot Output Unguided]()
+![Screenshot Output Unguided](https://github.com/imrtn/Modul-10-Struktur-Data/blob/3af6ec41a2f1258c40f8cbeb4808fe6b745fda1e/Modul%2010/Output/output.png)
 
 
 ## Kesimpulan
